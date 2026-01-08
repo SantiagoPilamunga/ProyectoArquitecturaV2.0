@@ -1,0 +1,43 @@
+.customer-edit-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #fef9c3, #fffbeb);
+}
+
+.customer-edit-form {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border-left: 6px solid #facc15;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.customer-edit-form h2 {
+  margin-bottom: 15px;
+  color: #92400e;
+}
+
+.customer-edit-form input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.customer-edit-form button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #facc15;
+  color: #422006;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.customer-edit-form button:hover {
+  background: #eab308;
+}

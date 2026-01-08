@@ -1,0 +1,25 @@
+.product-detail-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+}
+
+.product-detail-card {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border-left: 6px solid #3b82f6;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.product-detail-card h2 {
+  margin-bottom: 15px;
+  color: #1e3a8a;
+}
+
+.product-detail-card p {
+  margin: 8px 0;
+  color: #334155;
+}
